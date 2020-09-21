@@ -12,7 +12,9 @@
 > To start using the app, you can click on the button "Add course", a popup box with show up to you so you can type your course code in the label "Add to course list".
 > After typing the course code, press "Add course" button to confirm that, and you will see that your course has been added to your courses list.
 > And if you which to remove a course, you can click on that "X" mark, so that the course does not appear anymore on your course list.
-> You can check the github of the program's constructor by clicking on the "GitHub" button
+> You can check the github of the program's constructor by clicking on the "GitHub" button.
 
 **System architecture:**
 > * This system uses some frameworks and libraries such as Express.js and React.js.
+> * The database system is built using MongoDB.
+
